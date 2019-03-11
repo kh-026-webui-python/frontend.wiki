@@ -1,5 +1,5 @@
 ## Introduction to npm
-`npm` is the standard package manager for Node.js. It includes a CLI (Command Line Client) that can be used to download and install software.
+`npm` is the standard package manager for Node.js. It includes a CLI (Command Line Client) that can be used to download and install software. Project uses 3.5.2 version.
 ## Check that you have node and npm installed
 To check if you have Node.js installed, run this command in your terminal:  
 `node -v`  
