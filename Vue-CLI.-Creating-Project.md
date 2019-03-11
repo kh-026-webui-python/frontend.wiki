@@ -10,8 +10,7 @@ CLI stands for Command Line Interface, and the Vue CLI provides a full system fo
 * It enables Hot Module Replacement (HMR) So when you save your project, changes appear instantly in the browser. This configuration is based on webpack-dev-server.
 
 ## Installing the CLI
-In order to use the CLI, you’ll need to have Node.js version 8 or above installed (8.10.0+ is recommended).
-
+In order to use the CLI, you’ll need to have Node.js version 8 or above installed (8.10.0+ is recommended) and [npm](https://github.com/kh-026-webui-python/frontend/wiki/NPM)  
 To install the CLI, run this command in your terminal:
 
     npm i -g @vue/cli
