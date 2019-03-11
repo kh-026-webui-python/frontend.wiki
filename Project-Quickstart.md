@@ -8,7 +8,10 @@ $ npm install
 This command will read all the dependencies that were defined in the package.json file and automatically installs them for you.
 
 ## Compiles and hot-reloads for development
+```
 npm run serve
-
+```
 ## Compiles and minifies for production
+```
 npm run build
+```
